@@ -68,7 +68,7 @@ function initChart(csvText, leftContainerId = "left-chart") {
   const labels = data.map((row) => row['pct']);
   Highcharts.chart(leftContainerId, {
     chart: {
-      type: "bar",
+      type: "line",
       height: 500,
     },
     title: {
@@ -114,22 +114,15 @@ function initChart(csvText, leftContainerId = "left-chart") {
       shared: false,
       formatter() {
         const categoryName = this.key;
-        return `<b>${this.series.name}</b><br><b>${categoryName}: </b>`+Highcharts.numberFormat(this.y, 0, '.', ',');
+        return `<b>${this.series.name}</b><br><b>${categoryName}: </b>`+Highcharts.numberFormat(this.y, 1, '.', ',');
       },
     },
     series: [
       {
         name: "Retention Rate",
         color: "#ffbe46",
-        data: data.map((row) => row.pct),
-        dataLabels: {
-          enabled: true,
-          align: 'left',
-          formatter: function() {
-            const label = labels[this.x];
-            return '<b>' + label + '%</b>';
-          }
-        }
+        data: data.map((row) => row.pct)
+        
       },
       
     ],
