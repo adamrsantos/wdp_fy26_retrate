@@ -1,7 +1,6 @@
 <!-- Container for the two side-by-side horizontal bar charts -->
 <div id="chart-container" style="display:flex; width:100%; min-height:400px;">
   <div id="left-chart" style="flex:1; min-height:400px;"></div>
-  <div id="right-chart" style="flex:1; min-height:400px;"></div>
 </div>
 
 <!-- Highcharts -->
@@ -9,7 +8,7 @@
 <script src="https://code.highcharts.com/modules/accessibility.js"></script>
 
 <!-- Your script -->
-<script src="side_by_side_bar.js?v=2026-10-22-3"></script>
+<script src="bar_chart.js"></script>
 <script>
   const cacheBust = new Date().getTime();
   fetch("fy26_ret_rate.csv?cacheBust=" + cacheBust)
