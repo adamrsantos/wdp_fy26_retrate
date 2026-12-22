@@ -77,7 +77,7 @@ function initChart(csvText, leftContainerId = "left-chart") {
     xAxis: {
       categories: categories,
       title: {
-        text: "Quarter",
+        text: "Date",
       },
       labels: {
         formatter() {
@@ -90,7 +90,7 @@ function initChart(csvText, leftContainerId = "left-chart") {
     yAxis: {
       type: "linear",
       title: {
-        text: null,
+        text: 'Percent (%)',
       },
       labels: {
         style: {
