@@ -80,10 +80,11 @@ function initChart(csvText, leftContainerId = "left-chart") {
         text: "Quarter",
       },
       labels: {
-        // formatter() {
-        //   return categories[this.value] || this.value;
-        // },
-        step: 1,
+        formatter() {
+          const label = String(this.value);
+          return label.includes('Q1') ? label : null;
+        },
+        // step: 1,
       },
     },
     yAxis: {
