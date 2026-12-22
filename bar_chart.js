@@ -82,7 +82,7 @@ function initChart(csvText, leftContainerId = "left-chart") {
       labels: {
         formatter() {
           const label = String(this.value);
-          return label.includes('Q1') ? label : null;
+          return label.includes('Q1') ? label.replace('-Q1','') : null;
         },
         // step: 1,
       },
